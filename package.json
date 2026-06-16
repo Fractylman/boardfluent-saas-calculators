@@ -1,0 +1,58 @@
+{
+  "name": "boardfluent-saas-calculators",
+  "version": "1.0.0",
+  "description": "Dependency-free TypeScript library of SaaS metric calculators from BoardFluent",
+  "type": "module",
+  "author": "Mike Dayton",
+  "license": "MIT",
+  "homepage": "https://boardfluent.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Fractylman/boardfluent-saas-calculators.git"
+  },
+  "keywords": [
+    "saas",
+    "metrics",
+    "calculators",
+    "arr",
+    "mrr",
+    "nrr",
+    "grr",
+    "cac",
+    "ltv",
+    "rule-of-40",
+    "burn-multiple",
+    "boardfluent"
+  ],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "tsup": "^8.1.0",
+    "typescript": "^5.4.5",
+    "vitest": "^1.6.0"
+  }
+}
